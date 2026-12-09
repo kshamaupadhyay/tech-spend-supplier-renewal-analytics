@@ -102,4 +102,4 @@ tools/recalc_and_verify.sh                              # needs LibreOffice
 
 ---
 
-Built by [Kshama Upadhyay](https://github.com/Kshama16).
+Built by [Kshama Upadhyay](https://github.com/kshamaupadhyay).
